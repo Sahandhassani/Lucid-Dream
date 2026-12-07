@@ -1,0 +1,42 @@
+{
+  "readings": {
+    "dream-two-moons": "If this were written in coffee grounds, I’d read the two moons as two invitations. You let the train leave without you, and suddenly every season had a front door. Perhaps some part of you is enjoying the freedom to linger before choosing a direction. Which door would you go back to?",
+    "dream-little-room": "What a patient little letter, waiting through all those visits. In a playful reading, the bookshop is the shelf where you keep unfinished stories, and the room upstairs is the one you are still writing. The drawing gives you a small wink: perhaps the person you came to meet was the one looking out of the window.",
+    "dream-suspended-ocean": "Your dream turned the sky into an aquarium and made you the artist standing beneath it. The fish seem to say that wonder can be so close you forget to look up. I’d keep the detail about the leaves: two worlds felt one another every time the wind moved.",
+    "dream-blue-gate": "My coffee-cup version goes like this: you remembered the welcome before you remembered the house. Maybe your blue gate opens for a feeling, and the person laughing is everyone who has ever made you feel at home. What color would you paint the other side?",
+    "dream-doorway-sea": "A door without a wall sounds like an invitation with no deadline. The violet staircase could be your curiosity, and the sea the familiar rhythm you like to keep nearby. Sitting on the first step was a lovely choice: your dream let you try on a possibility at your own pace.",
+    "dream-garden-maps": "If I read your paper flower like a fortune, I'd say you collect places by ear. Perhaps the maps are journeys you can already enjoy without setting out. That little corner of pillow feels like a souvenir smuggled back from a very good trip."
+  },
+  "dreams": [
+    {
+      "id":"dream-ferry-moons","author":"lale-arden","title":"Ay taşıyan vapur",
+      "text":"Vapur Karaköy’den ayrılırken güvertedeki herkes kâğıttan bir fener katlıyordu. Benimkinin bir köşesi ıslandı. Kurusun diye havaya kaldırınca elimden uçtu ve Boğaz’ın üstünde ince bir aya dönüştü. Diğer yolcular da fenerlerini bıraktı. Üsküdar’a yanaştığımızda denizde sayamayacağım kadar ay vardı.",
+      "interpretation":"Kahve fincanında çıksaydı, ıslanan o köşeyi hayalin imzası sayardım. Belki de aksilik sandığın küçücük bir ayrıntı sana ait bir ışığa dönüştü. Vapurdaki herkesin ayını suya bırakması, insanın sevincini paylaşınca ufkun biraz daha genişlemesi gibi. En çok hangi ayın yansıması aklında kaldı?",
+      "kind":"Lucid dream","mood":"Wonder","tags":["Boğaz","ferry","lanterns"],"createdAt":"2026-12-02T10:18:00Z"
+    },
+    {
+      "id":"dream-raindrop-orchestra","author":"remy-ives","title":"The orchestra on the wet street",
+      "text":"Rain was falling upward on my way home. Outside the bakery, a cello stood on its endpin and bowed itself. A trumpet was conducting the crossing lights. I stepped into a puddle and heard the single piano note the whole street had been waiting for. All the windows lit up at once.",
+      "interpretation":"My playful reading is that your city saved a seat in the orchestra for you. The note came from an ordinary footstep, which makes me wonder whether a small thing you do has more reach than you realize. The trumpet bossing the traffic lights is probably just enjoying its night out.",
+      "kind":"Dream","mood":"Playful","tags":["music","rain","cities"],"createdAt":"2026-12-01T19:14:00Z"
+    },
+    {
+      "id":"dream-swimming-stars","author":"ada-marlow","title":"The stars swam down to the telescope",
+      "text":"At the observatory the dome opened like a scallop shell. A shoal of little stars swam through the opening, leaving pale trails over the brass instruments. One paused in front of my eye, as if it were looking at me through its own telescope. Then a whole constellation curled up in the empty chair beside me.",
+      "interpretation":"In the language of a bedtime fable, the sky got curious about the person who watches it. Perhaps the constellation in the chair is a picture of the company you find in your favorite interests. I'd like to know what that last, unhurried star thought of your observatory.",
+      "kind":"Dream art","mood":"Awe","tags":["stars","observatory","water"],"createdAt":"2026-12-02T09:12:00Z"
+    },
+    {
+      "id":"dream-glass-moths","author":"oren-moss","title":"The greenhouse opens after midnight",
+      "text":"I found the same greenhouse again, this time by following the sound of a teaspoon on glass. Inside, pale mushrooms glowed beneath the benches. Moths with transparent wings settled over them like little lampshades. When I turned to leave, a gardener handed me a pot of ordinary dark soil and said, ‘Come by after midnight.’",
+      "interpretation":"That invitation sounds like a gardener’s version of a cliffhanger. The glass moths could be tiny witnesses to something slow and private taking shape. Maybe the unremarkable pot is the interesting part: your dream trusted you to come back before you knew what was growing.",
+      "kind":"Recurring dream","mood":"Curious","tags":["recurring","greenhouse","moths"],"createdAt":"2026-12-03T08:14:00Z"
+    },
+    {
+      "id":"dream-paper-ticket","author":"leo-vale","title":"A ticket for the way home",
+      "text":"A conductor punched a little star into a blank ticket and handed it back to me. I asked where it went. ‘You tell me in the morning,’ she said. I woke up before the train arrived.",
+      "interpretation":"For a playful reading, the blank ticket might stand for a plan that only needs your handwriting. That conductor sounds rather good at giving people time to decide.",
+      "kind":"Dream","mood":"Calm","tags":["train","home"],"createdAt":"2026-12-03T12:10:00Z","textOnly":true
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+// Fictional examples for the local prototype. These are not real user accounts,
+// research observations, clinical interpretations, or live community activity.
+export const seedPosts = [
+  {
+    id: 'dream-two-moons',
+    author: { id: 'mira-chen', name: 'Mira Chen', handle: 'mira.afterdark', avatar: 'MC', color: '#a78bfa' },
+    title: 'The city had two moons',
+    text: 'I was waiting for a train when I noticed two moons reflected in the platform glass. That was the moment I realized I was dreaming. I forgot the train and spent the rest of the dream walking through streets I somehow recognized. Every door opened onto a different season.',
+    interpretation: 'One possible reflection: noticing something impossible may connect with your curiosity or sense of freedom. The changing seasons could be a useful prompt to think about change in your own life. Your associations matter more than any fixed meaning.',
+    imageUrl: '/assets/dreamscape.png',
+    kind: 'Lucid dream',
+    mood: 'Wonder',
+    tags: ['lucid', 'cityscapes', 'two-moons'],
+    likes: 128,
+    comments: [
+      { id: 'two-moons-comment-1', author: 'Elias North', text: 'The doors opening onto different seasons is such a vivid detail.' },
+      { id: 'two-moons-comment-2', author: 'Sana Rivers', text: 'I love that you chose to explore instead of catching the train.' },
+    ],
+    createdAt: '2026-12-03T16:32:00Z',
+    visibility: 'public',
+    isSample: true,
+  },
+  {
+    id: 'dream-little-room',
+    author: { id: 'elias-north', name: 'Elias North', handle: 'elias.inbetween', avatar: 'EN', color: '#93c5fd' },
+    title: 'A room I keep returning to',
+    text: 'Every few months I find the same little room above a bookshop. The window looks out over water, and there is always a letter on the desk. Last night, for the first time, I remembered to open it. Inside was a drawing of the room, with me standing at the window.',
+    interpretation: 'A recurring place can be interesting to record without assigning it a universal explanation. What feels familiar about the room? Noticing how your feelings change across visits may tell you more than the room itself.',
+    imageUrl: '/assets/dreamscape.png',
+    kind: 'Recurring dream',
+    mood: 'Curious',
+    tags: ['recurring', 'dream-journal', 'places'],
+    likes: 86,
+    comments: [
+      { id: 'little-room-comment-1', author: 'Mira Chen', text: 'Did the room feel different after you opened the letter?' },
+    ],
+    createdAt: '2026-12-03T14:08:00Z',
+    visibility: 'public',
+    isSample: true,
+  },
+  {
+    id: 'dream-suspended-ocean',
+    author: { id: 'theo-park', name: 'Theo Park', handle: 'theo.drawsdreams', avatar: 'TP', color: '#5eead4' },
+    title: 'An ocean suspended above the forest',
+    text: 'There was a whole ocean above the trees. Fish passed over us like clouds, and every time the wind moved the leaves, the water rippled too. I wanted to draw it before the details disappeared. The strangest part was how ordinary it felt while I was there.',
+    interpretation: 'You might use this image as a creative starting point: what happens when two familiar places exchange roles? There is no single established meaning for a floating ocean. The feeling of calm or surprise you remember can guide your own reflection.',
+    imageUrl: '/assets/dream-ocean.svg',
+    kind: 'Dream art',
+    mood: 'Awe',
+    tags: ['surreal', 'dream-art', 'nature'],
+    likes: 214,
+    comments: [
+      { id: 'suspended-ocean-comment-1', author: 'Nia Sol', text: 'The fish passing like clouds makes this so easy to imagine.' },
+      { id: 'suspended-ocean-comment-2', author: 'Sana Rivers', text: 'I would love to paint the moment the leaves and water move together.' },
+    ],
+    createdAt: '2026-12-03T10:45:00Z',
+    visibility: 'public',
+    isSample: true,
+  },
+  {
+    id: 'dream-blue-gate',
+    author: { id: 'sana-rivers', name: 'Sana Rivers', handle: 'sana.remembers', avatar: 'SR', color: '#f9a8d4' },
+    title: 'I remembered the feeling before the story',
+    text: 'Nothing came back at first except a feeling of being completely at home. I wrote that down. A few minutes later I remembered the garden, the blue gate, and someone laughing just out of sight. I still do not know who was there, but I remember feeling welcome.',
+    interpretation: 'This entry could be a prompt to reflect on what makes a place feel welcoming to you. You do not need to identify every person or symbol for the memory to be meaningful. Start with the feeling you actually remember.',
+    imageUrl: '/assets/dream-garden.svg',
+    kind: 'Reflection',
+    mood: 'Peaceful',
+    tags: ['recall', 'reflection', 'beginners'],
+    likes: 67,
+    comments: [
+      { id: 'blue-gate-comment-1', author: 'Elias North', text: 'Writing down just the feeling is a lovely place to begin.' },
+    ],
+    createdAt: '2026-12-02T19:20:00Z',
+    visibility: 'public',
+    isSample: true,
+  },
+  {
+    id: 'dream-doorway-sea',
+    author: { id: 'nia-sol', name: 'Nia Sol', handle: 'nia.nightswim', avatar: 'NS', color: '#fbbf24' },
+    title: 'The doorway at the edge of the sea',
+    text: 'A doorway stood on the beach with no wall around it. From one side I could see the horizon. From the other, a staircase disappeared into a violet sky. I knew I was dreaming and decided to sit on the first step instead of rushing through. I watched the colors change until I woke up.',
+    interpretation: 'The doorway might invite you to think about choice or curiosity, if those ideas fit your experience. Sitting on the step could simply be the detail you enjoyed most. Treat this as a question to explore, not a conclusion about yourself.',
+    imageUrl: '/assets/dream-portal.svg',
+    kind: 'Lucid dream',
+    mood: 'Calm',
+    tags: ['lucid', 'doorways', 'ocean'],
+    likes: 153,
+    comments: [
+      { id: 'doorway-sea-comment-1', author: 'Theo Park', text: 'Sometimes the best part is staying still long enough to notice everything.' },
+    ],
+    createdAt: '2026-12-02T13:15:00Z',
+    visibility: 'public',
+    isSample: true,
+  },
+  {
+    id: 'dream-garden-maps',
+    author: { id: 'leo-vale', name: 'Leo Vale', handle: 'leo.paperworlds', avatar: 'LV', color: '#c4b5fd' },
+    title: 'A garden made of folded maps',
+    text: 'The flowers were folded from maps of places I had never been. When a petal opened, I could hear a few seconds of that place: rain on a roof, a crowded station, a bicycle bell. I tried to bring one flower home, but woke up holding the corner of my pillow.',
+    interpretation: 'You could explore what travel, imagined places, or familiar sounds mean to you. The dream also stands on its own as an inventive image; it does not need to hide a message. What detail would you like to keep?',
+    imageUrl: '/assets/dream-garden.svg',
+    kind: 'Dream art',
+    mood: 'Playful',
+    tags: ['dream-art', 'travel', 'sound'],
+    likes: 92,
+    comments: [],
+    createdAt: '2026-12-01T18:40:00Z',
+    visibility: 'public',
+    isSample: true,
+  },
+];
+
+export const circles = [
+  { id: 'lucid-beginnings', name: 'Lucid Beginnings', description: 'First moments of awareness, small discoveries, and questions from curious dreamers.', tag: 'lucid', imageUrl: '/assets/dream-portal.svg' },
+  { id: 'recurring-worlds', name: 'Recurring Worlds', description: 'The places, people, and stories that find their way back into our dreams.', tag: 'recurring', imageUrl: '/assets/dreamscape.png' },
+  { id: 'dream-art', name: 'Dream Art', description: 'Turn a remembered scene into a drawing, a story, or a new visual world.', tag: 'dream-art', imageUrl: '/assets/dream-ocean.svg' },
+];
+
+export const artStyles = [
+  { id: 'ethereal', name: 'Ethereal', description: 'Soft color, drifting light, and details at the edge of memory.' },
+  { id: 'cinematic', name: 'Cinematic', description: 'Atmospheric light, expansive scenes, and a sense of scale.' },
+  { id: 'watercolor', name: 'Watercolor', description: 'Expressive washes of color and a dreamlike illustrated texture.' },
+  { id: 'surreal', name: 'Surreal', description: 'Unexpected spaces and impossible combinations.' },
+];
+
+export const teamDisciplines = [
+  { title: 'Biomedical research', description: 'A background in brain imaging and brain-tumor research informs the questions we want to explore.' },
+  { title: 'Data science & AI', description: 'Connecting generative models, thoughtful interpretation, and personal creative expression.' },
+  { title: 'EEG & wearable technology', description: 'Exploring future connections between brain-signal sensing and accessible personal devices.' },
+  { title: 'Signal processing', description: 'Experience with signals and patterns, with a focus on careful analysis and responsible interpretation.' },
+];
+
+export const roadmap = [
+  {
+    title: 'From dream notes to artwork',
+    description: 'Create a personal gallery from dream notes, AI artwork, and editable reflections. Explore the demo, or connect AI in the local app.',
+    status: 'The first chapter',
+  },
+  {
+    title: 'A dataset built with consent',
+    description: 'Explore an opt-in research dataset alongside existing dream research. Participation would be separate from social posting, with clear consent, access rules, and withdrawal terms defined before collection.',
+    status: 'Research concept',
+  },
+  {
+    title: 'EEG and wearable connections',
+    description: 'Investigate compatible wearables and research-grade EEG workflows with qualified collaborators. Any connection would require device support, validation, and separate consent; this prototype does not record EEG or diagnose disease.',
+    status: 'Research concept',
+  },
+];

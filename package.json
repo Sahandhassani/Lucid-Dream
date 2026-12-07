@@ -1,0 +1,33 @@
+{
+  "name": "lucid-dream",
+  "version": "3.0.0-beta.1",
+  "private": true,
+  "type": "module",
+  "description": "Lucid Dream web beta with private journaling, a community feed and Dream Dust.",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:client": "vite --host 127.0.0.1",
+    "dev:server": "node --env-file-if-exists=.env server/index.mjs",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "start": "node --env-file-if-exists=.env server/index.mjs",
+    "test": "node --test server/*.test.mjs server/test.mjs",
+    "prestart": "node --env-file-if-exists=.env scripts/seed-beta.mjs",
+    "predev": "node scripts/prepare-gallery.mjs && node --env-file-if-exists=.env scripts/seed-beta.mjs",
+    "seed:beta": "node --env-file-if-exists=.env scripts/seed-beta.mjs",
+    "prebuild": "node scripts/prepare-gallery.mjs",
+    "predev:client": "node scripts/prepare-gallery.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "lucide-react": "^0.468.0"
+  },
+  "devDependencies": {
+    "vite": "^7.2.2",
+    "@vitejs/plugin-react": "^5.1.0"
+  }
+}

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">A violet doorway at the edge of a dream sea</title>
+  <desc id="desc">An original surreal illustration of a luminous freestanding arch and steps beside a quiet purple ocean beneath a crescent moon.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0b102f"/><stop offset=".55" stop-color="#3a2e68"/><stop offset="1" stop-color="#bc83a0"/></linearGradient>
+    <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#7c6ca5"/><stop offset=".3" stop-color="#554b83"/><stop offset="1" stop-color="#151d3b"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#ba9aff" stop-opacity=".5"/><stop offset="1" stop-color="#ba9aff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="arch" x1="0" y1="0" x2="1" y2=".7"><stop stop-color="#f0d5ee"/><stop offset=".4" stop-color="#bda3e1"/><stop offset="1" stop-color="#66569b"/></linearGradient>
+    <linearGradient id="door" x2="0" y2="1"><stop stop-color="#201a54"/><stop offset=".65" stop-color="#7b65b7"/><stop offset="1" stop-color="#e1b4d5"/></linearGradient>
+    <linearGradient id="steps" x2="0" y2="1"><stop stop-color="#cebbdf"/><stop offset="1" stop-color="#665d8f"/></linearGradient>
+    <linearGradient id="reflection" x2="0" y2="1"><stop stop-color="#c9a3ec" stop-opacity=".4"/><stop offset="1" stop-color="#c9a3ec" stop-opacity="0"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="30"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+    <clipPath id="inside"><path d="M570 462V260a70 70 0 0 1 140 0v202Z"/></clipPath>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1280v720H0z"/>
+  <ellipse cx="640" cy="340" rx="390" ry="340" fill="url(#halo)"/>
+  <g fill="#e9ddff"><circle cx="76" cy="106" r="1.5"/><circle cx="174" cy="61" r="1.1"/><circle cx="269" cy="175" r="1.4"/><circle cx="350" cy="86" r="1.7"/><circle cx="433" cy="144" r="1.1"/><circle cx="561" cy="58" r="1.2"/><circle cx="735" cy="82" r="1.6"/><circle cx="858" cy="51" r="1.1"/><circle cx="1026" cy="89" r="1.3"/><circle cx="1159" cy="156" r="1.7"/><circle cx="1215" cy="58" r="1.2"/><circle cx="123" cy="250" r="1.2"/><circle cx="1005" cy="279" r="1.3"/></g>
+  <path d="M927 122a49 49 0 1 0 62 64 45 45 0 0 1-62-64Z" fill="#f8dce6"/>
+  <path d="m370 206 4 10 10 4-10 4-4 10-4-10-10-4 10-4Z" fill="#decdff" opacity=".8"/>
+  <path d="m1072 197 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z" fill="#decdff" opacity=".8"/>
+  <path d="M0 370 130 312 238 358 349 301 467 382 589 336 690 382 813 316 952 370 1096 304 1280 377V471H0Z" fill="#514271" opacity=".6"/>
+  <path d="M0 397c175-15 304 23 478-2s300 22 427-2 261 2 375 1V720H0Z" fill="url(#sea)"/>
+  <path d="M0 397c175-15 304 23 478-2s300 22 427-2 261 2 375 1" fill="none" stroke="#d7a6c0" stroke-width="2" opacity=".5"/>
+  <g stroke="#c6b1d8" opacity=".18" fill="none"><path d="M0 423h143m37 0h173m548 0h95m69 0h215"/><path d="M60 457h216m46 0h110m419 0h163m69 0h99"/><path d="M0 502h182m64 0h154m503 0h198m48 0h131"/><path d="M29 548h221m-99 13h217m546-15h212m-56 16h210"/></g>
+  <ellipse cx="640" cy="477" rx="191" ry="49" fill="#dac0ff" opacity=".18" filter="url(#blur)"/>
+  <path d="M543 467V260a97 97 0 0 1 194 0v207Z" fill="#3e326a"/>
+  <path d="M570 462V260a70 70 0 0 1 140 0v202Z" fill="url(#door)"/>
+  <g clip-path="url(#inside)">
+    <circle cx="658" cy="253" r="33" fill="#cbb4f0" opacity=".45"/>
+    <path d="M565 462h154v-16H582v-15h119v-14H597v-14h90v-14h-75v-13h61v-13h-47v-13h33v-13h-20v-13h9v-12" fill="none" stroke="#d6c4ef" stroke-width="8" opacity=".65"/>
+    <g fill="#f3e6ff"><circle cx="606" cy="251" r="1.3"/><circle cx="684" cy="302" r="1"/><circle cx="627" cy="214" r="1.1"/></g>
+  </g>
+  <path d="M543 467V260a97 97 0 0 1 194 0v207h-27V260a70 70 0 0 0-140 0v207Z" fill="url(#arch)"/>
+  <path d="M552 467V260a88 88 0 0 1 176 0v207" fill="none" stroke="#f7e5f7" stroke-opacity=".7" stroke-width="2"/>
+  <path d="M568 463V260a72 72 0 0 1 144 0v203" fill="none" stroke="#e4cbff" stroke-width="3" opacity=".6" filter="url(#soft)"/>
+  <path d="M525 467h230v17H525ZM509 484h262v18H509ZM491 502h298v20H491ZM469 522h342v22H469ZM443 544h394v25H443Z" fill="url(#steps)"/>
+  <g fill="none" stroke="#eedaf4" stroke-opacity=".4"><path d="M525 467h230M509 484h262M491 502h298M469 522h342M443 544h394"/></g>
+  <path d="M443 569h394l114 151H333Z" fill="url(#reflection)"/>
+  <g fill="none" stroke="#b996d1" stroke-opacity=".25"><path d="M477 588h315M464 607h350M434 635h413M401 670h482"/></g>
+  <path d="M0 608c74-26 106-66 178-53 36 7 71 30 94 73 44 7 81 34 122 92H0ZM1280 590c-70-9-120 5-159 46-78-2-122 34-158 84h317Z" fill="#111a32"/>
+  <path d="M24 620c69-19 110-51 157-41l65 57-73-7-44 18Z" fill="#242a48"/><path d="m1097 672 39-26 73-28 50 6-63 27-32 28Z" fill="#262b49"/>
+  <g fill="#17182f"><circle cx="665" cy="437" r="6"/><path d="m660 444-6 16 9 9 9-3-3-22Z"/><path d="m664 462 19 8 7 14h-6l-7-9-18-6ZM658 461l-9 17-16 7-2-5 13-7 5-16Z"/></g>
+  <path d="M93 349c30-8 51-8 77-2m-22-2 23-7" stroke="#b1a2cb" stroke-opacity=".3" fill="none" stroke-width="2"/>
+</svg>

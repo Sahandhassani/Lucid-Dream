@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#0b0914"><meta name="description" content="A small brain connects to 48 floating dream images arranged in an open hemisphere. As it rotates, you can see the wires through the gaps between the frames.">
+<title>Lucid Dream · Dream Mosaic</title><link rel="icon" href="moon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?art=open-mosaic">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head><body>
+<div class="theater" id="theater">
+  <div class="aura" aria-hidden="true"></div>
+  <div id="stage" class="stage">
+    <img class="still" id="still" src="assets/open-mosaic/mosaic-poster.jpg" alt="A small rose-colored brain connects by wire to 48 floating silver-framed dream images. The gaps between the tiles reveal the hollow interior.">
+    <canvas id="canvas" tabindex="0" aria-label="Interactive 3D dream sculpture. Drag or use arrow keys to orbit. Scroll or pinch to zoom. Press Space to pause."></canvas>
+    <video id="film" playsinline muted loop preload="none" poster="assets/open-mosaic/mosaic-poster.jpg" aria-label="Rotating Lucid Dream opening film"></video>
+  </div>
+  <header class="mast chrome">
+    <div class="identity"><img src="moon.svg" alt=""><span>Lucid <em>Dream</em></span></div>
+    <div class="actions">
+      <button class="tiles-button" id="browse-tiles" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Dream tiles</button>
+      <a class="icon-btn download" href="assets/open-mosaic/lucid-dream-mosaic-loop.mp4" download="lucid-dream-mosaic-loop.mp4" title="Download the opening film" aria-label="Download the opening film"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg></a>
+      <button class="icon-btn" id="expand" title="Full screen" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+    </div>
+  </header>
+  <div id="status" class="status" role="status">Loading 3D scene…</div>
+  <footer class="chrome footer">
+    <div class="caption"><div class="art-title">Dream Mosaic</div><div id="hint" class="hint">Drag to orbit <span>·</span> Scroll to zoom</div></div>
+    <div class="playback" aria-label="Playback controls">
+      <button id="play" class="play-btn" aria-label="Pause rotation" title="Pause rotation"><svg id="play-icon" viewBox="0 0 24 24"><path d="M9 6v12m6-12v12"/></svg></button>
+      <label class="sr" for="timeline">Rotation angle</label><input type="range" min="0" max="360" step="0.1" value="0" id="timeline">
+      <output id="angle" for="timeline">0°</output>
+      <button id="reset" class="reset" aria-label="Reset viewpoint and rotation" title="Reset viewpoint and rotation"><svg viewBox="0 0 24 24"><path d="M4 9a8 8 0 1 1 1 8M4 4v5h5"/></svg></button>
+    </div>
+    <div class="modes" role="group" aria-label="Viewing mode"><button id="mode-3d" aria-pressed="true">Interactive 3D</button><button id="mode-film" aria-pressed="false">Film</button></div>
+  </footer>
+</div>
+<dialog id="tile-dialog" aria-labelledby="gallery-title">
+  <div class="gallery-head"><h2 id="gallery-title">Dream tiles</h2><button id="tile-close" class="icon-btn" aria-label="Close dream tiles"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+  <div id="tile-grid" class="tile-grid"></div>
+  <div id="tile-detail" hidden>
+    <div class="tile-image-wrap"><img id="tile-image" alt=""></div>
+    <div class="detail-controls"><button id="tile-back" class="text-btn">All tiles</button><div id="tile-caption" aria-live="polite"></div><div class="steps"><button id="tile-prev" class="icon-btn" aria-label="Previous tile"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button><button id="tile-next" class="icon-btn" aria-label="Next tile"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div></div>
+  </div>
+</dialog>
+<noscript><style>#status,.playback,.modes,#expand{display:none}</style><p><a href="assets/open-mosaic/lucid-dream-mosaic-loop.mp4">Play the rotating opening film</a></p></noscript>
+<script type="module" src="player.js?art=open-mosaic"></script>
+</body></html>

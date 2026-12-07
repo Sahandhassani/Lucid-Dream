@@ -1,0 +1,47 @@
+name: Lucid Dream web beta
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: lucid-beta-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - name: Package tested release
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.BETA_DEPLOY == 'true'
+        run: |
+          tar -czf "$RUNNER_TEMP/lucid-release.tgz" Dockerfile Caddyfile compose.yaml compose.https.yaml dist server seed scripts package.json
+      - name: Deploy tested release to the beta Droplet
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.BETA_DEPLOY == 'true'
+        env:
+          BETA_HOST: ${{ secrets.BETA_HOST }}
+          BETA_USER: ${{ secrets.BETA_USER }}
+          DEPLOY_KEY: ${{ secrets.BETA_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.BETA_KNOWN_HOSTS }}
+        run: |
+          set -eu
+          test -n "$BETA_HOST" && test -n "$BETA_USER" && test -n "$DEPLOY_KEY" && test -n "$KNOWN_HOSTS"
+          install -m 700 -d "$HOME/.ssh"
+          umask 077
+          printf '%s\n' "$DEPLOY_KEY" > "$HOME/.ssh/lucid_beta"
+          printf '%s\n' "$KNOWN_HOSTS" > "$HOME/.ssh/known_hosts"
+          remote="${BETA_USER}@${BETA_HOST}"
+          tag="lucid-${GITHUB_SHA}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          opts=(-i "$HOME/.ssh/lucid_beta" -o BatchMode=yes -o StrictHostKeyChecking=yes)
+          ssh "${opts[@]}" "$remote" "umask 077 && mkdir ~/$tag"
+          scp "${opts[@]}" "$RUNNER_TEMP/lucid-release.tgz" "$remote:~/$tag/release.tgz"
+          ssh "${opts[@]}" "$remote" "cd ~/$tag && tar -xzf release.tgz && rm release.tgz && bash scripts/activate-beta.sh"

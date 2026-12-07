@@ -1,0 +1,172 @@
+{
+  "profiles": [
+    {
+      "id": "mira-chen",
+      "name": "Mira Chen",
+      "handle": "mira.afterdark",
+      "color": "#a78bfa",
+      "bio": "I write down the first strange detail I remember and follow it from there."
+    },
+    {
+      "id": "elias-north",
+      "name": "Elias North",
+      "handle": "elias.inbetween",
+      "color": "#93c5fd",
+      "bio": "Collector of impossible rooms, letters and recurring places."
+    },
+    {
+      "id": "theo-park",
+      "name": "Theo Park",
+      "handle": "theo.drawsdreams",
+      "color": "#5eead4",
+      "bio": "Dreams usually end up in my sketchbook before breakfast."
+    },
+    {
+      "id": "sana-rivers",
+      "name": "Sana Rivers",
+      "handle": "sana.remembers",
+      "color": "#f9a8d4",
+      "bio": "Here for the feelings and sounds that stay after waking."
+    },
+    {
+      "id": "nia-sol",
+      "name": "Nia Sol",
+      "handle": "nia.nightswim",
+      "color": "#fbbf24",
+      "bio": "I keep finding doorways on the same imaginary stretch of coast."
+    },
+    {
+      "id": "leo-vale",
+      "name": "Leo Vale",
+      "handle": "leo.paperworlds",
+      "color": "#c4b5fd",
+      "bio": "Fond of dream maps, lost stations and places made of paper."
+    },
+    {
+      "id": "lale-arden",
+      "name": "Lale Arden",
+      "handle": "lale.moonletters",
+      "color": "#67c6c9",
+      "bio": "I keep a notebook by the window for half-remembered journeys."
+    },
+    {
+      "id": "remy-ives",
+      "name": "Rémy Ives",
+      "handle": "remy.afterhours",
+      "color": "#e5aa9d",
+      "bio": "Collecting the sounds of fictional cities after dark."
+    },
+    {
+      "id": "ada-marlow",
+      "name": "Ada Marlow",
+      "handle": "ada.stargazer",
+      "color": "#98a9e6",
+      "bio": "Sketching constellations from the skies I remember."
+    },
+    {
+      "id": "oren-moss",
+      "name": "Oren Moss",
+      "handle": "oren.nightgarden",
+      "color": "#91ba9d",
+      "bio": "Night gardens, quiet paths and the things that grow there."
+    }
+  ],
+  "dreams": [
+    {
+      "id": "dream-two-moons",
+      "author": "mira-chen",
+      "title": "The city had two moons",
+      "text": "I was waiting for a train when I noticed two moons reflected in the platform glass. That was the moment I realized I was dreaming. I forgot the train and spent the rest of the dream walking through streets I somehow recognized. Every door opened onto a different season.",
+      "interpretation": "One possible reflection: noticing something impossible may connect with your curiosity or sense of freedom. The changing seasons could be a useful prompt to think about change in your own life. Your associations matter more than any fixed meaning.",
+      "imageUrl": "/assets/dreamscape.png",
+      "kind": "Lucid dream",
+      "mood": "Wonder",
+      "tags": [
+        "lucid",
+        "cityscapes",
+        "two-moons"
+      ],
+      "createdAt": "2026-12-03T16:32:00Z"
+    },
+    {
+      "id": "dream-little-room",
+      "author": "elias-north",
+      "title": "A room I keep returning to",
+      "text": "Every few months I find the same little room above a bookshop. The window looks out over water, and there is always a letter on the desk. Last night, for the first time, I remembered to open it. Inside was a drawing of the room, with me standing at the window.",
+      "interpretation": "A recurring place can be interesting to record without assigning it a universal explanation. What feels familiar about the room? Noticing how your feelings change across visits may tell you more than the room itself.",
+      "imageUrl": "/assets/dreamscape.png",
+      "kind": "Recurring dream",
+      "mood": "Curious",
+      "tags": [
+        "recurring",
+        "dream-journal",
+        "places"
+      ],
+      "createdAt": "2026-12-03T14:08:00Z"
+    },
+    {
+      "id": "dream-suspended-ocean",
+      "author": "theo-park",
+      "title": "An ocean suspended above the forest",
+      "text": "There was a whole ocean above the trees. Fish passed over us like clouds, and every time the wind moved the leaves, the water rippled too. I wanted to draw it before the details disappeared. The strangest part was how ordinary it felt while I was there.",
+      "interpretation": "You might use this image as a creative starting point: what happens when two familiar places exchange roles? There is no single established meaning for a floating ocean. The feeling of calm or surprise you remember can guide your own reflection.",
+      "imageUrl": "/assets/dream-ocean.svg",
+      "kind": "Dream art",
+      "mood": "Awe",
+      "tags": [
+        "surreal",
+        "dream-art",
+        "nature"
+      ],
+      "createdAt": "2026-12-03T10:45:00Z"
+    },
+    {
+      "id": "dream-blue-gate",
+      "author": "sana-rivers",
+      "title": "I remembered the feeling before the story",
+      "text": "Nothing came back at first except a feeling of being completely at home. I wrote that down. A few minutes later I remembered the garden, the blue gate, and someone laughing just out of sight. I still do not know who was there, but I remember feeling welcome.",
+      "interpretation": "This entry could be a prompt to reflect on what makes a place feel welcoming to you. You do not need to identify every person or symbol for the memory to be meaningful. Start with the feeling you actually remember.",
+      "imageUrl": "/assets/dream-garden.svg",
+      "kind": "Reflection",
+      "mood": "Peaceful",
+      "tags": [
+        "recall",
+        "reflection",
+        "beginners"
+      ],
+      "createdAt": "2026-12-02T19:20:00Z"
+    },
+    {
+      "id": "dream-doorway-sea",
+      "author": "nia-sol",
+      "title": "The doorway at the edge of the sea",
+      "text": "A doorway stood on the beach with no wall around it. From one side I could see the horizon. From the other, a staircase disappeared into a violet sky. I knew I was dreaming and decided to sit on the first step instead of rushing through. I watched the colors change until I woke up.",
+      "interpretation": "The doorway might invite you to think about choice or curiosity, if those ideas fit your experience. Sitting on the step could simply be the detail you enjoyed most. Treat this as a question to explore, not a conclusion about yourself.",
+      "imageUrl": "/assets/dream-portal.svg",
+      "kind": "Lucid dream",
+      "mood": "Calm",
+      "tags": [
+        "lucid",
+        "doorways",
+        "ocean"
+      ],
+      "createdAt": "2026-12-02T13:15:00Z"
+    },
+    {
+      "id": "dream-garden-maps",
+      "author": "leo-vale",
+      "title": "A garden made of folded maps",
+      "text": "The flowers were folded from maps of places I had never been. When a petal opened, I could hear a few seconds of that place: rain on a roof, a crowded station, a bicycle bell. I tried to bring one flower home, but woke up holding the corner of my pillow.",
+      "interpretation": "You could explore what travel, imagined places, or familiar sounds mean to you. The dream also stands on its own as an inventive image; it does not need to hide a message. What detail would you like to keep?",
+      "imageUrl": "/assets/dream-garden.svg",
+      "kind": "Dream art",
+      "mood": "Playful",
+      "tags": [
+        "dream-art",
+        "travel",
+        "sound"
+      ],
+      "createdAt": "2026-12-01T18:40:00Z"
+    }
+  ]
+}
